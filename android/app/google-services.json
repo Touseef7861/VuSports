@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "696245752600",
+    "project_id": "vusportsapp-cc588",
+    "storage_bucket": "vusportsapp-cc588.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:696245752600:android:a5a079da700b96c1b3046d",
+        "android_client_info": {
+          "package_name": "com.vusports"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDt_y-Ie_OnZ_FlooD-g8hSWLxcj8okjoc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

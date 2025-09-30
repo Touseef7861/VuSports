@@ -1,0 +1,20 @@
+{
+  "_comment": "This is a placeholder file. Replace this with your actual google-services.json from Firebase Console",
+  "_instructions": [
+    "1. Go to https://console.firebase.google.com/",
+    "2. Select your VU Sports project",
+    "3. Go to Project Settings > General",
+    "4. Scroll down to 'Your apps' section",
+    "5. Click on Android app or add new Android app",
+    "6. Download google-services.json",
+    "7. Replace this file with the downloaded google-services.json"
+  ],
+  "_required_fields": [
+    "project_info.project_id",
+    "client[0].client_info.mobilesdk_app_id",
+    "client[0].api_key[0].current_key",
+    "client[0].services.appinvite_service.other_platform_oauth_client"
+  ],
+  "_package_name": "com.vusports",
+  "_warning": "DO NOT commit the real google-services.json to public repositories!"
+}
